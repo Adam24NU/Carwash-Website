@@ -1,0 +1,21 @@
+-e 
+# Environment files
+*.env
+*.env.*
+
+# Dependencies and build output
+node_modules/
+build/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editor and OS files
+.DS_Store
+._*
+.idea/
+
+# Local tool state
+.emergent/
