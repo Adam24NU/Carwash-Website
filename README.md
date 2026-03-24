@@ -85,4 +85,3 @@ yarn start
 ## Contact
 
 - Email: info@yourdomain.com
-- Location: Väla Centrum, Helsingborg
